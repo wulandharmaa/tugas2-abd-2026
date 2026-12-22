@@ -84,8 +84,8 @@ Identitas lengkap (nama, NIM, akun GitHub) dicantumkan di [`identitas.md`](ident
 
 | No | Nama | Peran / Kontribusi Utama |
 |:--:|------|--------------------------|
-| 1 | Wulan Dharma Putri | Lead Architect / Data Pipeline |
-| 2 | Richa Cinta Sari | Backend Query / DuckDB Engine |
+| 1 | Richa Cinta Sari | Lead Architect / Data Pipeline |
+| 2 | Wulan Dharma Putri | Backend Query / DuckDB Engine |
 | 3 | Selma Kadir Pelu | Frontend Streamlit / Visualisasi |
 
 ---
@@ -139,7 +139,7 @@ docker run -p 8501:8501 bigdata-dashboard
 ## Pernyataan Penggunaan AI (AI Disclosure Statement)
 
 Wajib diisi oleh seluruh kelompok:
-- **Apakah menggunakan AI (ChatGPT / Claude / GitHub Copilot / LLM lain)?** [Ya]
-- **Jika Ya, sebutkan alat yang digunakan:** [Claude]
+- **Apakah menggunakan AI (ChatGPT / Claude / GitHub Copilot / LLM lain)?** [Ya / Tidak]
+- **Jika Ya, sebutkan alat yang digunakan:** [Sebutkan alat]
 - **Komponen mana yang dibantu AI:** [Misal: saran kueri SQL window function, perbaikan CSS layout]
 - **Komitmen Tim:** Seluruh anggota tim memahami sepenuhnya kode yang diserahkan dan bertanggung jawab penuh atas integritas serta fungsionalitas aplikasi saat evaluasi/presentasi.
